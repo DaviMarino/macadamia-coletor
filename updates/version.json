@@ -4,12 +4,12 @@
     "application": "macadamia-coletor",
     "channel": "development",
     "platform": "windows-x64",
-    "version": "0.2.8",
-    "url": "https://github.com/DaviMarino/macadamia-coletor/releases/download/v0.2.8/macadamia-0.2.8-windows-x64.zip",
-    "size": 57375733,
-    "sha256": "be14e26712a102d0ee9b7a9f3f31f1b34e58823d881f87cc6e9637add56fdcf3",
-    "issued_utc": "2026-11-19T00:52:18.177268+00:00",
-    "expires_utc": "2026-12-19T00:52:18.177268+00:00"
+    "version": "0.2.9",
+    "url": "https://github.com/DaviMarino/macadamia-coletor/releases/download/v0.2.9/macadamia-0.2.9-windows-x64.zip",
+    "size": 57382905,
+    "sha256": "037fb8191f591323c8e93fdc0977e394a7702277993e1c86ad35a0b791fdc66e",
+    "issued_utc": "2026-12-09T23:27:57.720956+00:00",
+    "expires_utc": "2026-12-16T23:27:57.720956+00:00"
   },
-  "signature": "40DigEa1hBHkEoqD3Pvgo93mBvueXy+4IRSgMQiv5Z0RgRBKWhqEvJ+dCGdMcCR6wQ4ds8Hof4dlZ049zEeQCQ=="
+  "signature": "QadnhkCxzb3nWhM91n59wOVPaZzRr12H+qU19OdKsWWIx+pLUacCfYuoDKbSx1HIu60YAWLO81mJVm24CgYDBQ=="
 }
