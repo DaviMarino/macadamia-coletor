@@ -10,7 +10,7 @@ Coletor de telemetria para Le Mans Ultimate, com interface Windows e overlays. E
 
 
 
-1. Feche o coletor e baixe **Macadamia-Setup-0.2.8.exe** nas [versões oficiais](https://github.com/DaviMarino/macadamia-coletor/releases/tag/v0.2.8).
+1. Feche o coletor e baixe **Macadamia-Setup-0.2.11.exe** nas [versões oficiais](https://github.com/DaviMarino/macadamia-coletor/releases/latest).
 
 2. Execute o instalador sobre a instalação atual para atualizar o aplicativo, o helper e os atalhos.
 
@@ -32,7 +32,7 @@ O instalador funciona por usuário. Dados e configurações ficam fora da instal
 
 
 
-O ZIP é o pacote interno do atualizador. Quem já usa a 0.2.7 pode atualizar pelo aplicativo. Para uma instalação nova ou migração de versões antigas com helper local, use o Setup 0.2.8.
+O ZIP é o pacote interno do atualizador. Quem já usa o coletor pode atualizar pelo aplicativo. Para uma instalação nova ou migração de versões antigas com helper local, use o Setup da versão mais recente.
 
 
 
