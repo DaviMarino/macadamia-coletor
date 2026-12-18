@@ -10,7 +10,7 @@ Coletor de telemetria para Le Mans Ultimate, com interface Windows e overlays. E
 
 
 
-1. Feche o coletor e baixe **Macadamia-Setup-0.2.11.exe** nas [versões oficiais](https://github.com/DaviMarino/macadamia-coletor/releases/latest).
+1. Feche o coletor e baixe **Macadamia-Setup-0.2.12.exe** nas [versões oficiais](https://github.com/DaviMarino/macadamia-coletor/releases/latest).
 
 2. Execute o instalador sobre a instalação atual para atualizar o aplicativo, o helper e os atalhos.
 
@@ -58,3 +58,7 @@ Novas capturas preservam mais indicadores de suspensão, rodas, pneus, freios e 
 ## Novidades da 0.2.8
 
 A expiração do manifesto de atualização não bloqueia mais a abertura e a captura na versão instalada. As atualizações continuam protegidas por assinatura e verificação de integridade. [Notas da versão](https://github.com/DaviMarino/macadamia-coletor/releases/tag/v0.2.8).
+
+## Novidades da 0.2.12
+
+O rádio opcional recebe comandos em português e funciona com o botão do volante. Em **Overlays → Comando de voz**, escolha o microfone e mapeie o botão. Diga “aba corrida”, “aba box” ou “aba chat”. O processamento de voz é local. Confira os ajustes da parada no menu do jogo. [Notas da versão e downloads](https://github.com/DaviMarino/macadamia-coletor/releases/tag/v0.2.12).
